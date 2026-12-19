@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Alex Santos — Investigação Particular</title>
+<meta name="description" content="Investigação particular com sigilo, dentro da lei. Conta seu caso de forma confidencial."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--surface:#161c26;--surface2:#1c2533;--ink:#eef2f7;--muted:#a7b3c2;--line:#2a3648;--brand:#ffc531;--brand-ink:#241a00;--accent:#ffc531}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.08;margin:0}
+p{margin:0}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}section{padding:52px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:999px;border:2px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;font:inherit}
+.btn-main{background:var(--brand);color:var(--brand-ink)}.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.hero{padding:52px 0 36px}.hello{display:inline-block;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:18px}
+h1{font-size:clamp(38px,7vw,62px);font-weight:800}h1 .mark{color:var(--accent)}
+.hero-sub{margin-top:18px;font-size:19px;color:var(--muted);max-width:36em}.hero-sub strong{color:var(--ink)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hero-note{margin-top:16px;font-size:15px;color:var(--muted)}
+h2{font-size:clamp(28px,4.5vw,40px);font-weight:800}.sec-head{max-width:42em;margin-bottom:30px}.sec-head p{margin-top:10px;color:var(--muted);font-size:18px}
+.rows{border-top:2px solid var(--line)}.row{display:grid;gap:6px;padding:24px 4px;border-bottom:2px solid var(--line)}
+@media(min-width:720px){.row{grid-template-columns:64px 1fr 1.4fr;gap:20px}}
+.row .num{font-family:"Bricolage Grotesque";font-weight:800;font-size:26px;color:var(--muted)}.row h3{font-size:23px}.row p{color:var(--muted)}.row p b{color:var(--ink)}
+.steps{display:grid;gap:16px}@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--surface2);border-radius:20px;padding:24px}.step .n{width:40px;height:40px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}.step p{color:var(--muted)}
+.form-shell{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px}@media(min-width:720px){.form-shell{padding:36px}}
+.field{margin-bottom:24px}label,.field-label{display:block;font-weight:700;margin-bottom:8px}.hint{font-weight:400;color:var(--muted);font-size:14px}
+input[type=text],input[type=email],input[type=password],textarea{width:100%;min-height:52px;padding:13px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:130px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{min-height:48px;padding:11px 18px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;cursor:pointer;font:inherit}
+.chip[aria-pressed=true]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.two{display:grid;gap:0 20px}@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
+.warn{display:none;margin-top:14px;font-weight:600}.warn.show{display:block}.ok{display:none;margin-top:14px;font-weight:700}.ok.show{display:block}
+.case{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}.case pre{white-space:pre-wrap;word-break:break-word;font:inherit}
+.case textarea{min-height:80px;margin:12px 0}.case .acts{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:40px 0;border-top:2px solid var(--line)}footer p{color:var(--muted)}
+.faq details{border-bottom:2px solid var(--line);padding:6px 0}.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 4px}.faq p{color:var(--muted);padding:0 4px 18px}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><div class="wrap">
+<span class="hello">🔒 Sigilo garantido</span>
+<h1>Investigação <span class="mark">particular</span>, com discrição e dentro da lei.</h1>
+<p class="hero-sub">Sou o <strong>Alex Santos</strong>, formado em Criminologia. Você conta seu caso de forma confidencial, eu analiso com calma e te digo, com sinceridade, se consigo ajudar — <strong>sem exposição e sem julgamento</strong>.</p>
+<div class="hero-ctas"><a class="btn btn-main" href="#caso">Contar meu caso</a><a class="btn btn-ghost" href="#servicos">Ver serviços</a><a class="btn btn-ghost" href="#area-alex">Área do Alex</a></div>
+<p class="hero-note">Trabalho amparado pela Lei nº 13.432/2017, que regula a profissão de detetive particular no Brasil.</p>
+</div></div>
+
+<section id="servicos" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>Serviços</h2><p>Casos particulares e não criminais, sempre por meios lícitos, com contrato e relatório escrito.</p></div>
+<div class="rows">
+<div class="row"><div class="num">01</div><h3>Conjugal e familiar</h3><p>Apuração discreta de fatos da vida familiar — <b>sem invadir privacidade, sem escuta e sem rastreamento ilegal</b>.</p></div>
+<div class="row"><div class="num">02</div><h3>Localização de pessoas</h3><p>Busca por meios lícitos de pessoa desaparecida da sua vida ou devedor, <b>respeitando a lei e a privacidade</b>.</p></div>
+<div class="row"><div class="num">03</div><h3>Empresarial</h3><p>Apuração interna para empresas, <b>com contrato e autorização</b>, para entender o que está acontecendo no seu negócio.</p></div>
+<div class="row"><div class="num">04</div><h3>Relatório para advogado</h3><p>Organização dos fatos e das provas lícitas em <b>relatório escrito</b>, pra você levar ao seu advogado.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>Como funciona</h2></div>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Você conta o caso</h3><p>Preenche o formulário confidencial aqui embaixo. Só eu leio.</p></div>
+<div class="step"><div class="n">2</div><h3>Eu analiso e respondo</h3><p>Te chamo no contato que você deixar e digo se consigo pegar o caso.</p></div>
+<div class="step"><div class="n">3</div><h3>Contrato e relatório</h3><p>Se fechar, tudo com contrato escrito e, no fim, relatório do que foi apurado.</p></div>
+</div></div></section>
+
+<section id="caso" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>Conta seu caso</h2><p>Confidencial. Preenche o que souber — o resto a gente conversa em sigilo.</p></div>
+<form class="form-shell" id="caseForm" novalidate>
+<div class="two">
+<div class="field"><label for="nome">Seu nome</label><input type="text" id="nome" placeholder="Como posso te chamar?"/></div>
+<div class="field"><label for="contato">Seu WhatsApp <span class="hint">(pra eu responder)</span></label><input type="text" id="contato" placeholder="Ex.: (82) 99999-9999"/></div>
+</div>
+<div class="field"><span class="field-label">Tipo de caso</span>
+<div class="chips" id="tipoChips">
+<button type="button" class="chip" data-value="Conjugal e familiar" aria-pressed="false">Conjugal e familiar</button>
+<button type="button" class="chip" data-value="Localização de pessoa" aria-pressed="false">Localização de pessoa</button>
+<button type="button" class="chip" data-value="Empresarial" aria-pressed="false">Empresarial</button>
+<button type="button" class="chip" data-value="Relatório para advogado" aria-pressed="false">Relatório para advogado</button>
+<button type="button" class="chip" data-value="Outro" aria-pressed="false">Outro</button>
+</div></div>
+<div class="field"><label for="detalhes">Conta o que aconteceu <span class="hint">(do seu jeito)</span></label>
+<textarea id="detalhes" placeholder="Conta com calma: o que aconteceu, o que você quer descobrir e desde quando…"></textarea></div>
+<p class="warn" id="warn">Conta pelo menos um pouquinho do caso e deixa um contato pra eu responder. 🙂</p>
+<p class="ok" id="okMsg">Recebido em sigilo. ✅ Vou analisar e te chamar.</p>
+<button type="button" class="btn btn-main" id="sendBtn">Enviar em sigilo 🔒</button>
+</form>
+</div></section>
+
+<section id="area-alex" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>Área do Alex</h2><p>Área restrita pra ler e responder os casos.</p></div>
+<div class="form-shell">
+<div id="loginBox">
+<div class="two">
+<div class="field"><label for="email">E-mail</label><input type="email" id="email" autocomplete="username"/></div>
+<div class="field"><label for="senha">Senha</label><input type="password" id="senha" autocomplete="current-password"/></div>
+</div>
+<button type="button" class="btn btn-main" id="loginBtn">Entrar</button>
+<p class="warn" id="loginWarn"></p>
+</div>
+<div id="casesBox" style="display:none">
+<p style="margin-bottom:16px"><button type="button" class="btn btn-ghost" id="logoutBtn">Sair</button></p>
+<h3 style="margin-bottom:14px">Casos recebidos</h3>
+<div id="casesList"><p>Nenhum caso ainda.</p></div>
+</div>
+</div></div></section>
+
+<section class="faq" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>Perguntas frequentes</h2></div>
+<details><summary>Meu caso fica em sigilo?</summary><p>Sim. O que você contar aqui só eu leio, e o trabalho é feito com discrição, com contrato e relatório escrito, como manda a Lei nº 13.432/2017.</p></details>
+<details><summary>Você faz escuta ou invade celular?</summary><p>Não. Isso é ilegal. Trabalho só com meios lícitos — sem escuta, sem invasão, sem rastreamento ilegal e sem me passar por polícia.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende do caso. Primeiro você conta, eu analiso se consigo ajudar e a gente combina tudo antes de começar, sem surpresa.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><p><strong style="color:var(--ink)">Alex Santos</strong> — Investigação Particular · Sigilo e dentro da lei</p></div></footer>
+
+<script>
+(function(){
+  var tipo="";
+  var chips=document.querySelectorAll("#tipoChips .chip");
+  chips.forEach(function(c){c.addEventListener("click",function(){
+    var on=c.getAttribute("aria-pressed")==="true";
+    chips.forEach(function(x){x.setAttribute("aria-pressed","false")});
+    c.setAttribute("aria-pressed",on?"false":"true"); tipo=on?"":c.getAttribute("data-value");
+  });});
+  function v(id){return document.getElementById(id).value.trim();}
+  window.__getCase=function(){return{nome:v("nome"),contato:v("contato"),tipo:tipo,detalhes:v("detalhes"),
+    mensagem:["Oi, Alex! Meu nome é "+(v("nome")||"—")+".","Tipo de caso: "+(tipo||"—"),"Caso: "+v("detalhes"),"Meu contato: "+v("contato")].join("\n")};}
+  window.__clearCase=function(){["nome","contato","detalhes"].forEach(function(id){document.getElementById(id).value="";});
+    tipo="";chips.forEach(function(c){c.setAttribute("aria-pressed","false")});};
+})();
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getFirestore, collection, addDoc, query, orderBy, onSnapshot, doc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+const firebaseConfig = {
+        apiKey: "AIzaSyAVLN4A2-xWwOGrwXLWkXYHU4r_yhjXdi4",
+        authDomain: "alex-santos-apps.firebaseapp.com",
+        projectId: "alex-santos-apps",
+        storageBucket: "alex-santos-apps.firebasestorage.app",
+        messagingSenderId: "393093209990",
+        appId: "1:393093209990:web:453116546ab78e19ffd607"
+      };
+const app=initializeApp(firebaseConfig), auth=getAuth(app), db=getFirestore(app);
+const $=id=>document.getElementById(id);
+
+$("sendBtn").addEventListener("click",async()=>{
+  const c=window.__getCase();
+  if(!c.detalhes||!c.contato){$("warn").classList.add("show");return;}
+  $("warn").classList.remove("show"); $("sendBtn").disabled=true; $("sendBtn").textContent="Enviando…";
+  try{
+    await addDoc(collection(db,"casos_investigacao"),{...c,status:"novo",resposta:"",criadoEm:serverTimestamp()});
+    window.__clearCase(); $("okMsg").classList.add("show");
+  }catch(e){alert("Não deu pra enviar agora. Tenta de novo daqui a pouco.");}
+  $("sendBtn").disabled=false; $("sendBtn").textContent="Enviar em sigilo 🔒";
+});
+
+$("loginBtn").addEventListener("click",async()=>{
+  try{await signInWithEmailAndPassword(auth,$("email").value.trim(),$("senha").value);$("loginWarn").classList.remove("show");}
+  catch(e){$("loginWarn").textContent="E-mail ou senha errados.";$("loginWarn").classList.add("show");}
+});
+$("logoutBtn").addEventListener("click",()=>signOut(auth));
+
+function whatsNumber(contato){
+  let d=(contato||"").replace(/\D/g,""); if(d.startsWith("0"))d=d.slice(1);
+  if(d.length===10||d.length===11)d="55"+d;
+  return (d.length===12||d.length===13)&&d.startsWith("55")?d:null;
+}
+let unsub=null;
+onAuthStateChanged(auth,user=>{
+  $("loginBox").style.display=user?"none":"block";
+  $("casesBox").style.display=user?"block":"none";
+  if(unsub){unsub();unsub=null;}
+  if(!user)return;
+  unsub=onSnapshot(query(collection(db,"casos_investigacao"),orderBy("criadoEm","desc")),snap=>{
+    const list=$("casesList"); list.innerHTML=snap.empty?"<p>Nenhum caso ainda.</p>":"";
+    snap.forEach(d=>{
+      const c=d.data(), div=document.createElement("div"); div.className="case";
+      const pre=document.createElement("pre"); pre.textContent=c.mensagem||((c.nome||"")+"\n"+(c.detalhes||"")); div.appendChild(pre);
+      const ta=document.createElement("textarea"); ta.placeholder="Sua resposta pro cliente…"; ta.value=c.resposta||""; div.appendChild(ta);
+      const acts=document.createElement("div"); acts.className="acts";
+      const wa=document.createElement("button"); wa.className="btn btn-main"; wa.textContent="Enviar no WhatsApp";
+      wa.onclick=()=>{const n=whatsNumber(c.contato);
+        if(!n){alert("Contato não é WhatsApp válido: "+(c.contato||"—"));return;}
+        const txt=ta.value.trim()||("Oi, "+(c.nome||"")+"! Sou o Alex Santos. Recebi seu caso em sigilo e já estou analisando. Podemos conversar por aqui?");
+        window.open("https://wa.me/"+n+"?text="+encodeURIComponent(txt),"_blank");};
+      const del=document.createElement("button"); del.className="btn btn-ghost"; del.textContent="Apagar";
+      del.onclick=async()=>{if(confirm("Apagar este caso?"))await deleteDoc(doc(db,"casos_investigacao",d.id));};
+      acts.appendChild(wa); acts.appendChild(del); div.appendChild(acts); list.appendChild(div);
+    });
+  },()=>{$("casesList").innerHTML="<p>Sem permissão pra ler os casos. Confere as regras do Firestore.</p>";});
+});
+</script>
+</body>
+</html>
